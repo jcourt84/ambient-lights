@@ -160,26 +160,6 @@ document.addEventListener("DOMContentLoaded", () => {
 });
 
 // ========================================
-// TEMPORARY QUOTE FORM PREVIEW
-// ========================================
-
-const quoteForm = document.getElementById("quote-form");
-const formStatus = document.getElementById("form-status");
-
-if (quoteForm && formStatus) {
-
-    quoteForm.addEventListener("submit", (event) => {
-
-        event.preventDefault();
-
-        formStatus.textContent =
-            "Online quote requests are not available yet. Please contact us through Instagram or Facebook. Your information has not been submitted.";
-
-    });
-
-}
-
-// ========================================
 // HERO VIDEO ACCESSIBILITY
 // ========================================
 

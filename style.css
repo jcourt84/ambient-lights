@@ -1666,3 +1666,23 @@ body.lightbox-open {
     }
 
 }
+
+/* VERSION 6.1 — LIGHTING STUDIO PROMOTION */
+.studio-promo { background: radial-gradient(ellipse at 75% 50%, rgba(155,122,255,.13), transparent 65%), var(--background-dark); border-top: 1px solid var(--border); }
+.studio-promo-grid { display:grid; grid-template-columns:minmax(0,1.05fr) minmax(0,1fr); gap:clamp(28px,5vw,70px); align-items:center; }
+.studio-promo-visual { position:relative; display:block; overflow:hidden; border:1px solid var(--border); border-radius:15px; background:var(--surface); }
+.studio-promo-visual img { width:100%; aspect-ratio:4/3; object-fit:cover; }
+.studio-promo-visual span { position:absolute; inset:auto 0 0; padding:35px 20px 18px; background:linear-gradient(transparent,rgba(5,6,9,.95)); color:var(--white); font-size:12px; letter-spacing:1px; }
+.studio-promo-copy h2 { font-family:'Barlow Condensed',sans-serif; font-size:clamp(38px,5vw,64px); line-height:1.04; color:var(--white); margin-bottom:20px; }
+.studio-promo-copy h2 span { display:block; background:var(--gradient); background-clip:text; -webkit-background-clip:text; color:transparent; }
+.studio-promo-copy p:not(.eyebrow) { color:var(--muted); }
+.studio-promo-features { list-style:none; margin:22px 0 28px; display:grid; gap:8px; }
+.studio-promo-features li::before { content:'✦'; color:var(--blue); margin-right:10px; }
+.studio-promo-note { font-size:12px; margin-top:14px; }
+.navigation .studio-nav-link { color:var(--blue); font-weight:700; white-space:nowrap; }
+.studio-contact-card { text-align:center; }
+.studio-contact-card h3 { color:var(--white); font-size:28px; margin-bottom:12px; }
+.studio-contact-card p { color:var(--muted); margin:12px auto; max-width:620px; }
+.studio-contact-card .button { margin:12px 0; }
+@media (min-width:769px) and (max-width:1000px) { .navigation { gap:14px; } .navbar { gap:16px; } .navigation .nav-button { padding:10px 14px; } }
+@media (max-width:768px) { .studio-promo-grid { grid-template-columns:1fr; } .studio-promo-copy .button { width:100%; } }
