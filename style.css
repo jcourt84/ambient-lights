@@ -1795,3 +1795,40 @@ body.lightbox-open {
         width: 100%;
     }
 }
+/* VERSION 6.2 — CINEMATIC HOMEPAGE HERO */
+.hero#home {
+    min-height: 640px;
+    min-height: clamp(540px, 78svh, 760px);
+    border-bottom: 1px solid var(--border);
+    background: #08090f;
+}
+.hero#home .hero-video-wrapper {
+    background: #08090f url("images/ambient-multicolor.webp") center / cover no-repeat;
+}
+.hero#home .hero-video-overlay {
+    background: linear-gradient(90deg, rgba(5,6,9,.94) 0%, rgba(5,6,9,.80) 36%, rgba(5,6,9,.24) 100%), linear-gradient(0deg, rgba(5,6,9,.85), transparent 40%);
+}
+.hero#home .starfield { opacity: .22; }
+.hero#home .hero-content { text-align: left; padding: 84px 0; }
+.hero#home .eyebrow { max-width: 650px; letter-spacing: 2px; margin-bottom: 22px; }
+.hero#home h1 { max-width: 900px; font-size: clamp(48px, 6.2vw, 88px); line-height: .99; margin-bottom: 24px; }
+.hero#home .hero-description { max-width: 580px; margin: 0 0 30px; color: #e0e1ec; font-size: clamp(16px, 1.5vw, 19px); line-height: 1.65; }
+.hero#home .hero-buttons { justify-content: flex-start; gap: 14px; }
+.hero#home .secondary-button { background: rgba(8,9,15,.65); }
+.hero-quote-link { color: var(--blue); font-size: 14px; font-weight: 600; padding: 12px 8px; }
+.hero-quote-link:hover { color: var(--pink); }
+.hero-studio-note { margin-top: 18px; color: #c4c7d8; font-size: 12px; }
+@media (max-width: 768px) {
+    .hero#home { min-height: 600px; }
+    .hero#home .hero-content { text-align: center; padding: 65px 0; }
+    .hero#home .hero-video-overlay { background: linear-gradient(180deg, rgba(5,6,9,.65), rgba(5,6,9,.80) 50%, rgba(5,6,9,.95)); }
+    .hero#home h1 { font-size: clamp(40px, 8.5vw, 64px); }
+    .hero#home .hero-description, .hero#home .eyebrow { margin-left: auto; margin-right: auto; }
+    .hero#home .hero-buttons { justify-content: center; }
+}
+@media (max-width: 480px) {
+    .hero#home { min-height: 0; }
+    .hero#home .hero-content { padding: 56px 0; }
+    .hero#home .hero-buttons { align-items: stretch; }
+    .hero#home .eyebrow { letter-spacing: 1.5px; }
+}
